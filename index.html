@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- RECENT -->
+    <div class="card2">
+        <h2>Recent Generation</h2>
+
+        <!-- FIX: scroll container -->
+        <div class="output3-main" id="recentList"></div>
+    </div>
+
+    <!-- GENERATOR -->
+    <div class="card">
+
+        <h2>Password Generator</h2>
+
+        <div class="output">
+            <span id="password">Generated Password</span>
+            <button id="copyBtn">Copy</button>
+        </div>
+
+        <div class="settings">
+            <div class="range-group">
+                <label>Length: <span id="lengthVal">12</span></label>
+                <input type="range" id="length" min="6" max="20" value="12">
+            </div>
+
+            <div class="checkboxes">
+                <label><input type="checkbox" id="lower" checked> Lowercase</label>
+                <label><input type="checkbox" id="upper" checked> Uppercase</label>
+                <label><input type="checkbox" id="numbers" checked> Numbers</label>
+                <label><input type="checkbox" id="symbols" checked> Symbols</label>
+            </div>
+        </div>
+
+        <button class="btn" id="generate">Generate Password</button>
+        <button class="btn" id="save">Save Password</button>
+
+        <div class="strength">
+            <span id="strengthText">Strength: Weak</span>
+        </div>
+
+        <div class="strength-bar">
+            <div id="bar"></div>
+        </div>
+
+    </div>
+
+    <!-- SAVED -->
+    <div class="card2">
+        <h2>Password Saver</h2>
+        <div class="output2" id="savedList"></div>
+    </div>
+
+</div>
+
+<div class="toast" id="toast">Copied!</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
