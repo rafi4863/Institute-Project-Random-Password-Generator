@@ -279,3 +279,100 @@ h2 {
     opacity: 1;
     transform: translateY(0);
 }
+
+
+
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .container {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .card, .card2 {
+        width: 45%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    body {
+        height: auto;
+        padding: 20px 10px;
+        align-items: flex-start;
+    }
+
+    .container {
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .card, .card2 {
+        width: 100%;
+    }
+
+    .card2 {
+        height: auto;
+    }
+
+    .output3-main,
+    .output2 {
+        height: 250px;
+    }
+
+    .output {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .output button {
+        width: 100%;
+    }
+
+    .btn {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+    .card, .card2 {
+        padding: 15px;
+    }
+
+    .output span {
+        font-size: 12px;
+    }
+
+    .saved-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .saved-item div {
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .toast {
+        right: 10px;
+        left: 10px;
+        text-align: center;
+    }
+}
